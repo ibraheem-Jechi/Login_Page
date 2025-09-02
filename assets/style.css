@@ -1,0 +1,149 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+.login{
+    display: flex;
+    flex-direction: column;
+    font-family: "poppins" , sans-serif;
+    text-align: center;
+    width: 50%;
+    align-items: center;
+    justify-content: center;
+
+}body{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    overflow-x: hidden;
+}
+button:hover{
+    cursor: pointer;
+}
+
+
+.pro-pic{
+   bottom: 32.5%;
+  right: 91%;
+  position: absolute;
+  z-index: 5;
+  
+}
+.lock-pic{
+   bottom: 34.7%;
+  right: 91%;
+  position: absolute;
+  z-index: 5;
+  
+}
+.login-word{
+    text-align: center;
+    font-size: 30px;
+    font-weight:bolder;
+
+}
+.login-text{
+    text-align: center;
+    font-size: 17px;
+}
+.form-control{
+    background-color: #F0EDFFCC;
+    border-radius: 10px;
+    height: 25px;
+    margin: 5px;
+    width: 350px;
+    padding: 10px 45px;
+    border: 0.1px solid transparent;    
+    position: relative;
+}
+/* .login-all{
+    width: 50%;
+} */
+
+.input-group{
+    position: relative;
+}
+.login-button{
+    padding: 20px;
+     background: linear-gradient(135deg, #9181F4, #5038ED);
+    width: 150px;
+    border-radius: 15px;
+    margin-top: 20px;
+    color: white;
+    font-weight: 900;
+    
+}
+.others{
+    font-size: 25px;
+}
+.google-btn , .facebook-btn{
+    background-color: transparent;
+    width: 350px;
+     border-radius: 10px;
+    height: 60px;
+    margin: 5px;
+    padding: 5px;
+    display: flex;
+    gap: 20px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    /* margin-left: 477px; */
+   border: 0.1 inset gray;
+    
+}
+.second-half{
+    background-image: url("./Rectangle\ 4.png");
+    position: relative;
+    min-height: 700px;
+    min-width: 50%;
+    color: white;
+    font-weight:700 ;
+    font-size: 30px;
+    line-height: 46px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.hor-line{
+    width: 25%;
+    position: absolute;
+    opacity: 0.3;
+    top:62.5%;
+    z-index: -5;
+}
+.others{
+   background-color: white;
+}
+.women-pic{
+    position: absolute;
+    left: -12%;
+    top: 11%;
+}
+.second-page{
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    backdrop-filter: blur(10px);          /* Blur background behind */
+    -webkit-backdrop-filter: blur(10px);  /* For Safari */
+    border: 1px solid rgba(255, 255, 255, 0.2); /* Subtle border */
+
+    height: 500px;
+    width: 400px;
+}
+.women-text{
+    padding-left: 20px;
+}
+.rounded-pic{
+    position: absolute;
+    left: 16.3%;
+    top: 60%;
+}
+@media  (max-width:1100px){
+.second-half{
+    display: none;
+}
+.login{
+    width: 100%;
+}
+}
